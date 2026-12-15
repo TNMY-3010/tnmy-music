@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tnmy-3010.github.io/tnmy-music/sitemap.xml
